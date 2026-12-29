@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=VaultSpec Drive
+GenericName=Encrypted Cloud Storage
+Comment=End-to-end encrypted files, and a folder kept in sync
+Exec=vaultspec-drive
+Icon=me.vaultspec.Drive
+Terminal=false
+Categories=Utility;FileTools;Network;GTK;
+Keywords=drive;files;sync;cloud;storage;encrypted;
+StartupNotify=true
+StartupWMClass=me.vaultspec.Drive

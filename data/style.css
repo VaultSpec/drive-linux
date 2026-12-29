@@ -1,0 +1,19 @@
+/* VaultSpec Drive on libadwaita: Drive's teal, the same as the iPhone, Mac, Android and web apps.
+   style-dark.css swaps it when the desktop asks for dark. libadwaita loads both from the app's resource path. */
+@define-color accent_bg_color #0e8f86;
+@define-color accent_fg_color #ffffff;
+@define-color accent_color #0b7a72;
+
+.approval-number {
+  font-size: 56px;
+  font-weight: 800;
+  font-feature-settings: "tnum";
+  padding: 18px 36px;
+  border-radius: 24px;
+  background: alpha(currentColor, 0.07);
+}
+
+columnview.data-table > listview > row > cell {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
